@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CanvasCart</title>
+</head>
+<body>
+    <h1>add to cart</h1>
+    <p>product name shoes</p>
+    <p>product price 3000</p>
+    <button onclick="addtocart()">add to cart</button>
+    <h3 id="result">cart item:0</h3>
+    <script>
+        let count=0;
+        function addtocart(){
+            count=count+1;
+            document.getElementById("result").innerHTML="cart items : "+count;
+        }
+        </script>
+</body>
+</html>
